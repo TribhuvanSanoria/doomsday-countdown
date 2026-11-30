@@ -1,23 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOOM-OS // Latverian Terminal</title>
+  <meta name="description" content="DOOM-OS Latverian terminal and Doomsday countdown." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-    <head> 
 <body>
-    <h1>AVENGERS DOOMSDAY</h1>
-    <P>Doom is coming...</P>
+  <div class="crt-overlay" aria-hidden="true"></div>
 
-    <div><span id="days">0</span> days</div>
-    <div><span id="hours">0</span> hours</div>
-    <div><span id="minutes">0</span> minutes</div>
-    <div><span id="seconds">0</span> seconds</div>
-</div>
+  <header class="top-bar">
+    <div class="brand">
+      <span class="status-dot"></span>
+      <h1>DOOM-OS</h1>
+      <span class="sys-tag" id="threat-tag">[NOMINAL]</span>
+    </div>
 
-<script src="script.js"></script>
+    <div id="timer">
+      <div><span id="days">0</span>d</div>
+      <div><span id="hours">0</span>h</div>
+      <div><span id="minutes">0</span>m</div>
+      <div><span id="seconds">0</span>s</div>
+    </div>
+  </header>
+
+  <main class="terminal" id="terminal">
+    <div id="output" class="output"></div>
+
+    <form id="cmd-form" class="input-line" autocomplete="off">
+      <label for="cmd-input" class="prompt">victor@latveria:~$</label>
+      <input
+        type="text"
+        id="cmd-input"
+        placeholder="type 'help'..."
+        spellcheck="false"
+        autocapitalize="off"
+        autocomplete="off"
+        autofocus
+        disabled
+      />
+    </form>
+  </main>
+
+  <footer class="hint-bar">
+    COMMANDS: help | countdown | cast | incursion | clear
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
