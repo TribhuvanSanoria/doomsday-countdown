@@ -144,3 +144,77 @@ h1 {
   color: var(--muted);
   letter-spacing: 0.5px;
 }
+
+
+/* Terminal Output Colours */
+.line-green {
+  color: var(--accent);
+}
+
+.line-gold {
+  color: var(--brass);
+}
+
+.line-dim {
+  color: var(--muted);
+}
+
+.line-alert {
+  color: #e04f4f;
+  font-weight: 700;
+}
+
+/* Subtle Hardware Scanlines */
+.crt-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0, 0, 0, 0.12) 3px,
+    rgba(0, 0, 0, 0.12) 4px
+  );
+  z-index: 50;
+}
+
+/* Incursion Alert State */
+body.incursion-mode {
+  --bg: #110808;
+  --surface: #180c0c;
+  --border: #4a1e1e;
+  --accent: #e04f4f;
+  --brass: #e08e4f;
+  --text: #f0d8d8;
+  --muted: #8f5c5c;
+  animation: glitch-jolt 0.3s steps(2, end);
+}
+
+@keyframes glitch-jolt {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-4px, 1px); }
+  50% { transform: translate(4px, -1px); }
+  75% { transform: translate(-2px, 0); }
+}
+
+/* Mobile Layout */
+@media (max-width: 640px) {
+  .top-bar {
+    padding: 10px 12px;
+  }
+
+  .terminal {
+    padding: 14px 12px;
+    font-size: 14px;
+  }
+
+  .hint-bar {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+  #cmd-input {
+    font-size: 16px;
+  }
+}
