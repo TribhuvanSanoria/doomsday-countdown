@@ -10,3 +10,14 @@ h1 {
     font-size: 48px;
     color: #3ddc84;
 }
+
+#timer div {
+    border: 2px solid #3ddc84;
+    padding: 15px;
+    border-radius; 6px;
+}
+
+#timer span {
+    display: block;
+    font-size: 32px;
+}
