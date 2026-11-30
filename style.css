@@ -238,7 +238,7 @@ body.incursion-mode {
 }
 
 .credit .heart {
-    color.var(--accent);
+    color: var(--accent);
 }
 
 .credit a {
@@ -248,6 +248,6 @@ body.incursion-mode {
 }
 
 .credit a:hover {
-    color: var (--accent);
+    color: var(--accent);
     border-bottom-color: var(--accent);
 }
