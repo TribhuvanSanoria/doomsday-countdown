@@ -1,14 +1,18 @@
 body {
-    background: #111;
-    color: #eee;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    padding-top: 60px;
+background: radial-gradient(circle at top, #1b3a2a 0%, #0b0f0d 70%);
+color: #cfd8d3;
+font-family: "Share Tech Mono", monospace;
+text-align: center;
+min-height: 100vh;
+padding-top: 70px;
 }
 
 h1 {
-    font-size: 48px;
+    font-family: "Cinzel", serif;
+    font-size: 52px;
+    letter-spacing: 6px;
     color: #3ddc84;
+    text-shadow: 0 0 20px rgba(61, 220, 132, 0.5);
 }
 
 #timer div {
