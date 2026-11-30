@@ -218,3 +218,8 @@ body.incursion-mode {
     font-size: 16px;
   }
 }
+.disclaimer {
+    margin-top: 4px;
+    font-size: 11px;
+    color: #526158;
+}
